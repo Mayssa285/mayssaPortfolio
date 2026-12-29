@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz informatique | Mayssa Regaieg</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="parcours.html">Parcours</a></li>
+                <li><a href="competence.html">Compétences</a></li>
+                <li><a href="experiences.html">Expériences</a></li>
+                <li><a href="manifestations.html">Formations</a></li>
+                <li><a href="passions.html">Passions</a></li>
+                <li><a href="qquiz.html" class="active">Quiz</a></li>
+            </ul>
+
+        </nav>
+    </header>
+    <section class="section-title">
+        <span>TESTE TES CONNAISSANCES</span>
+            <h1>Quiz informatique</h1>
+            <p>
+                12 questions pour tester tes connaissances
+                en programmation, bases de données et technologies web.
+            </p>
+    </section>
+    <section class="quiz-info">
+        <div>
+            <i class="fa-solid fa-circle-question"></i>
+            <span>12 questions</span>
+        </div>
+        <div>
+            <i class="fa-solid fa-clock"></i>
+            <span>À ton rythme</span>
+        </div>
+        <div>
+            <i class="fa-solid fa-trophy"></i>
+            <span>Note sur 20</span>
+        </div>
+    </section>
+    <form id="quizForm">
+
+        <div class="quiz-table-container">
+            <table class="quiz-table">
+                <thead>
+                    <tr>
+                        <th>N°</th>
+                        <th>Question</th>
+                        <th>Propositions de réponse</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>01</td>
+                        <td>Que signifie HTML ?</td>
+                        <td>
+                            <label><input type="radio" name="q1" value="0"> HyperText Markup Language</label>
+                            <label><input type="radio" name="q1" value="1"> HighText Machine Language</label>
+                            <label><input type="radio" name="q1" value="2"> Hyper Transfer Main Language</label>
+                            <label><input type="radio" name="q1" value="3"> Home Tool Markup Language</label>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>02</td>
+                        <td>Quel langage permet de styliser une page web ?</td>
+                        <td>
+                            <label><input type="radio" name="q2" value="0"> Python</label>
+                            <label><input type="radio" name="q2" value="1"> CSS</label>
+                            <label><input type="radio" name="q2" value="2"> SQL</label>
+                            <label><input type="radio" name="q2" value="3"> C</label>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>03</td>
+                        <td>Quel langage rend une page web interactive ?</td>
+                        <td>
+                            <label><input type="radio" name="q3" value="0"> HTML</label>
+                            <label><input type="radio" name="q3" value="1"> CSS</label>
+                            <label><input type="radio" name="q3" value="2"> JavaScript</label>
+                            <label><input type="radio" name="q3" value="3"> XML</label>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>04</td>
+                        <td>Que signifie SQL ?</td>
+                        <td>
+                            <label><input type="radio" name="q4" value="0"> Simple Question Language</label>
+                            <label><input type="radio" name="q4" value="1"> Structured Query Language</label>
+                            <label><input type="radio" name="q4" value="2"> System Query Logic</label>
+                            <label><input type="radio" name="q4" value="3"> Standard Quick Language</label>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>05</td>
+                        <td>Quel langage est souvent utilisé en intelligence artificielle ?</td>
+                        <td>
+                            <label><input type="radio" name="q5" value="0"> Python</label>
+                            <label><input type="radio" name="q5" value="1"> HTML</label>
+                            <label><input type="radio" name="q5" value="2"> CSS</label>
+                            <label><input type="radio" name="q5" value="3"> XML</label>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>06</td>
+                        <td>Quelle balise HTML permet de créer un lien ?</td>
+                        <td>
+                            <label><input type="radio" name="q6" value="0"> &lt;p&gt;</label>
+                            <label><input type="radio" name="q6" value="1"> &lt;img&gt;</label>
+                            <label><input type="radio" name="q6" value="2"> &lt;a&gt;</label>
+                            <label><input type="radio" name="q6" value="3"> &lt;div&gt;</label>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>07</td>
+                        <td>Quelle instruction affiche un message dans la console JavaScript ?</td>
+                        <td>
+                            <label><input type="radio" name="q7" value="0"> print()</label>
+                            <label><input type="radio" name="q7" value="1"> console.log()</label>
+                            <label><input type="radio" name="q7" value="2"> echo()</label>
+                            <label><input type="radio" name="q7" value="3"> write()</label>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>08</td>
+                        <td>Quel SGBD est utilisé dans de nombreux projets web ?</td>
+                        <td>
+                            <label><input type="radio" name="q8" value="0"> MySQL</label>
+                            <label><input type="radio" name="q8" value="1"> Photoshop</label>
+                            <label><input type="radio" name="q8" value="2"> PowerPoint</label>
+                            <label><input type="radio" name="q8" value="3"> Visual Studio Code</label>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>09</td>
+                        <td>Que signifie API ?</td>
+                        <td>
+                            <label><input type="radio" name="q9" value="0"> Application Programming Interface</label>
+                            <label><input type="radio" name="q9" value="1"> Advanced Program Internet</label>
+                            <label><input type="radio" name="q9" value="2"> Automatic Programming Instruction</label>
+                            <label><input type="radio" name="q9" value="3"> Application Personal Information</label>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>10</td>
+                        <td>Quel framework JavaScript permet de créer des interfaces web ?</td>
+                        <td>
+                            <label><input type="radio" name="q10" value="0"> Laravel</label>
+                            <label><input type="radio" name="q10" value="1"> Vue.js</label>
+                            <label><input type="radio" name="q10" value="2"> Flask</label>
+                            <label><input type="radio" name="q10" value="3"> Django</label>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>11</td>
+                        <td>Quel langage est utilisé avec Laravel ?</td>
+                        <td>
+                            <label><input type="radio" name="q11" value="0"> Java</label>
+                            <label><input type="radio" name="q11" value="1"> Python</label>
+                            <label><input type="radio" name="q11" value="2"> PHP</label>
+                            <label><input type="radio" name="q11" value="3"> C</label>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>12</td>
+                        <td>Quelle balise représente le contenu principal d'une page ?</td>
+                        <td>
+                            <label><input type="radio" name="q12" value="0"> &lt;footer&gt;</label>
+                            <label><input type="radio" name="q12" value="1"> &lt;header&gt;</label>
+                            <label><input type="radio" name="q12" value="2"> &lt;main&gt;</label>
+                            <label><input type="radio" name="q12" value="3"> &lt;nav&gt;</label>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="quiz-actions">
+            <input type="button" value="Valider mes réponses"
+                class="quiz-submit" onclick="corriger('quizForm')">
+
+            <input type="reset" value="Recommencer"
+                class="quiz-reset">
+        </div>
+
+    </form>
+    <section id="quizResult" class="quiz-result" style="display:none;">
+
+        <div class="result-icon">
+            <i class="fa-solid fa-award"></i>
+        </div>
+
+        <h2>Résultat du quiz</h2>
+
+        <div id="scoreDisplay" class="result-score"></div>
+
+        <p id="resultMessage"></p>
+
+        <div id="correctionList" class="correction-list"></div>
+
+        <button type="button" class="quiz-submit" onclick="recommencerQuiz()">
+            <i class="fa-solid fa-rotate-left"></i>
+            Refaire le quiz
+        </button>
+
+    </section>
+<script>
+function corriger(id) {
+
+    var score = 0;
+    var correction = "";
+    var reponse;
+
+    // Question 1
+    if (document.getElementById(id).q1[0].checked == true) {
+        score++;
+        reponse = "HyperText Markup Language";
+        correction += "<p class='correct-answer'><strong>Question 1 : Correcte</strong><br>Votre réponse : " + reponse + "</p>";    
+    } else {    
+        if (document.getElementById(id).q1[1].checked == true)
+            reponse = "HighText Machine Language";
+        else if (document.getElementById(id).q1[2].checked == true)
+            reponse = "Hyper Transfer Main Language";
+        else if (document.getElementById(id).q1[3].checked == true)
+            reponse = "Home Tool Markup Language";
+        else
+            reponse = "Aucune réponse";
+
+        correction += "<p class='wrong-answer'><strong>Question 1 : Incorrecte</strong><br>Votre réponse : " + reponse + "<br>Bonne réponse : HyperText Markup Language</p>";    }
+
+    // Question 2
+    if (document.getElementById(id).q2[1].checked == true) {
+        score++;
+        reponse = "CSS";
+        correction += "<p class='correct-answer'><strong>Question 2 : Correcte</strong><br>Votre réponse : " + reponse + "</p>";    } else {
+        if (document.getElementById(id).q2[0].checked == true)
+            reponse = "Python";
+        else if (document.getElementById(id).q2[2].checked == true)
+            reponse = "SQL";
+        else if (document.getElementById(id).q2[3].checked == true)
+            reponse = "C";
+        else
+            reponse = "Aucune réponse";
+
+        correction += "<p class='wrong-answer'><strong>Question 2 : Incorrecte</strong><br>Votre réponse : " + reponse + "<br>Bonne réponse : CSS </p>";    }
+
+    // Question 3
+    if (document.getElementById(id).q3[2].checked == true) {
+        score++;
+        reponse = "JavaScript";
+        correction += "<p class='correct-answer'><strong>Question 3 : Correcte</strong><br>Votre réponse : " + reponse + "</p>";    } else {
+        if (document.getElementById(id).q3[0].checked == true)
+            reponse = "HTML";
+        else if (document.getElementById(id).q3[1].checked == true)
+            reponse = "CSS";
+        else if (document.getElementById(id).q3[3].checked == true)
+            reponse = "XML";
+        else
+            reponse = "Aucune réponse";
+
+        correction += "<p class='wrong-answer'><strong>Question 3 : Incorrecte</strong><br>Votre réponse : " + reponse + "<br>Bonne réponse : JavaScript </p>";    }
+
+    // Question 4
+    if (document.getElementById(id).q4[1].checked == true) {
+        score++;
+        reponse = "Structured Query Language";
+        correction += "<p class='correct-answer'><strong>Question 4 : Correcte</strong><br>Votre réponse : " + reponse + "</p>";    } else {
+        if (document.getElementById(id).q4[0].checked == true)
+            reponse = "Simple Question Language";
+        else if (document.getElementById(id).q4[2].checked == true)
+            reponse = "System Query Logic";
+        else if (document.getElementById(id).q4[3].checked == true)
+            reponse = "Standard Quick Language";
+        else
+            reponse = "Aucune réponse";
+
+        correction += "<p class='wrong-answer'><strong>Question 4 : Incorrecte</strong><br>Votre réponse : " + reponse + "<br>Bonne réponse : Structured Query Language</p>";    }
+
+    // Question 5
+    if (document.getElementById(id).q5[0].checked == true) {
+        score++;
+        reponse = "Python";
+        correction += "<p class='correct-answer'><strong>Question 5 : Correcte</strong><br>Votre réponse : " + reponse + "</p>";    } else {
+        if (document.getElementById(id).q5[1].checked == true)
+            reponse = "HTML";
+        else if (document.getElementById(id).q5[2].checked == true)
+            reponse = "CSS";
+        else if (document.getElementById(id).q5[3].checked == true)
+            reponse = "XML";
+        else
+            reponse = "Aucune réponse";
+
+        correction += "<p class='wrong-answer'><strong>Question 5 : Incorrecte</strong><br>Votre réponse : " + reponse + "<br>Bonne réponse : Python </p>";    }
+
+    // Question 6
+    if (document.getElementById(id).q6[2].checked == true) {
+        score++;
+        reponse = "&lt;a&gt;";
+        correction += "<p class='correct-answer'><strong>Question 6 : Correcte</strong><br>Votre réponse : " + reponse + "</p>";    } else {
+        if (document.getElementById(id).q6[0].checked == true)
+            reponse = "&lt;p&gt;";
+        else if (document.getElementById(id).q6[1].checked == true)
+            reponse = "&lt;img&gt;";
+        else if (document.getElementById(id).q6[3].checked == true)
+            reponse = "&lt;div&gt;";
+        else
+            reponse = "Aucune réponse";
+
+        correction += "<p class='wrong-answer'><strong>Question 6 : Incorrecte</strong><br>Votre réponse : " + reponse + "<br>Bonne réponse : &lt;a&gt;</p>";    }
+
+    // Question 7
+    if (document.getElementById(id).q7[1].checked == true) {
+        score++;
+        reponse = "console.log()";
+        correction += "<p class='correct-answer'><strong>Question 7 : Correcte</strong><br>Votre réponse : " + reponse + "</p>";    } else {
+        if (document.getElementById(id).q7[0].checked == true)
+            reponse = "print()";
+        else if (document.getElementById(id).q7[2].checked == true)
+            reponse = "echo()";
+        else if (document.getElementById(id).q7[3].checked == true)
+            reponse = "write()";
+        else
+            reponse = "Aucune réponse";
+
+        correction += "<p class='wrong-answer'><strong>Question 7 : Incorrecte</strong><br>Votre réponse : " + reponse + "<br>Bonne réponse : console.log()</p>";    }
+
+    // Question 8
+    if (document.getElementById(id).q8[0].checked == true) {
+        score++;
+        reponse = "MySQL";
+        correction += "<p class='correct-answer'><strong>Question 8 : Correcte</strong><br>Votre réponse : " + reponse + "</p>";    } else {
+        if (document.getElementById(id).q8[1].checked == true)
+            reponse = "Photoshop";
+        else if (document.getElementById(id).q8[2].checked == true)
+            reponse = "PowerPoint";
+        else if (document.getElementById(id).q8[3].checked == true)
+            reponse = "Visual Studio Code";
+        else
+            reponse = "Aucune réponse";
+
+        correction += "<p class='wrong-answer'><strong>Question 8 : Incorrecte</strong><br>Votre réponse : " + reponse + "<br>Bonne réponse : MySQL </p>";    }
+
+    // Question 9
+    if (document.getElementById(id).q9[0].checked == true) {
+        score++;
+        reponse = "Application Programming Interface";
+        correction += "<p class='correct-answer'><strong>Question 9 : Correcte</strong><br>Votre réponse : " + reponse + "</p>";    } else {
+        if (document.getElementById(id).q9[1].checked == true)
+            reponse = "Advanced Program Internet";
+        else if (document.getElementById(id).q9[2].checked == true)
+            reponse = "Automatic Programming Instruction";
+        else if (document.getElementById(id).q9[3].checked == true)
+            reponse = "Application Personal Information";
+        else
+            reponse = "Aucune réponse";
+
+        correction += "<p class='wrong-answer'><strong>Question 9 : Incorrecte</strong><br>Votre réponse : " + reponse + "<br>Bonne réponse : Application Programming Interface</p>";    }
+
+    // Question 10
+    if (document.getElementById(id).q10[1].checked == true) {
+        score++;
+        reponse = "Vue.js";
+        correction += "<p class='correct-answer'><strong>Question 10 : Correcte</strong><br>Votre réponse : " + reponse + "</p>";    } else {
+        if (document.getElementById(id).q10[0].checked == true)
+            reponse = "Laravel";
+        else if (document.getElementById(id).q10[2].checked == true)
+            reponse = "Flask";
+        else if (document.getElementById(id).q10[3].checked == true)
+            reponse = "Django";
+        else
+            reponse = "Aucune réponse";
+
+        correction += "<p class='wrong-answer'><strong>Question 10 : Incorrecte</strong><br>Votre réponse : " + reponse + "<br>Bonne réponse : Vue.js </p>";    }
+
+    // Question 11
+    if (document.getElementById(id).q11[2].checked == true) {
+        score++;
+        reponse = "PHP";
+        correction += "<p class='correct-answer'><strong>Question 11 : Correcte</strong><br>Votre réponse : " + reponse + "</p>";    } else {
+        if (document.getElementById(id).q11[0].checked == true)
+            reponse = "Java";
+        else if (document.getElementById(id).q11[1].checked == true)
+            reponse = "Python";
+        else if (document.getElementById(id).q11[3].checked == true)
+            reponse = "C";
+        else
+            reponse = "Aucune réponse";
+
+        correction += "<p class='wrong-answer'><strong>Question 11 : Incorrecte</strong><br>Votre réponse : " + reponse + "<br>Bonne réponse : PHP </p>";    }
+
+    // Question 12
+    if (document.getElementById(id).q12[2].checked == true) {
+        score++;
+        reponse = "&lt;main&gt;";
+        correction += "<p class='correct-answer'><strong>Question 12 : Correcte</strong><br>Votre réponse : " + reponse + "</p>";    } else {
+        if (document.getElementById(id).q12[0].checked == true)
+            reponse = "&lt;footer&gt;";
+        else if (document.getElementById(id).q12[1].checked == true)
+            reponse = "&lt;header&gt;";
+        else if (document.getElementById(id).q12[3].checked == true)
+            reponse = "&lt;nav&gt;";
+        else
+            reponse = "Aucune réponse";
+
+        correction += "<p class='wrong-answer'><strong>Question 12 : Incorrecte</strong><br>Votre réponse : " + reponse + "<br>Bonne réponse : &lt;main&gt;</p>";    }
+
+    var note = (score / 12) * 20;
+
+    document.getElementById("scoreDisplay").innerHTML =
+        score + " / 12 - " + note.toFixed(2) + " / 20";
+
+    if (score >= 9) {
+        document.getElementById("resultMessage").innerHTML =
+            "Bravo ! Très bon travail ! Continue comme ça.";
+    } else {
+        document.getElementById("resultMessage").innerHTML =
+            "Continue à apprendre et réessaie ! Tu peux faire mieux.";
+    }
+
+    document.getElementById("correctionList").innerHTML = correction;
+
+    document.getElementById("quizResult").style.display = "block";
+
+    document.getElementById("quizResult").scrollIntoView();
+}
+
+function recommencerQuiz() {
+    document.getElementById("quizForm").reset();
+    document.getElementById("quizResult").style.display = "none";
+    window.scrollTo(0, 0);
+}
+</script>
+<a href="#" id="back-to-top" title="Retour en haut">
+    <i class="fa-solid fa-arrow-up"></i>
+</a>
+<script src="script.js"></script>
+</body>
+</html>
